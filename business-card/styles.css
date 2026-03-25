@@ -1,0 +1,74 @@
+body {
+  background-image: url(https://i.pinimg.com/736x/86/57/59/865759bda0e8d5cd464fb4dae425dd91.jpg);
+  font-family: Arial, sans-serif;
+}
+
+.business-card {
+  background-color: rgba(219, 138, 114, 0.8);
+  border: 2px;
+  width: 300px;
+  padding: 20px;
+  margin-top: 100px;
+  text-align: center;
+  font-size: 16px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.profile-image {
+  opacity: 1;
+  border: solid rgb(58, 115, 117);
+  max-width: 100%;
+}
+
+.profile-image {
+  max-width: 100%;
+}
+
+p {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.social-media {
+  text-align: center;
+}
+
+.social-media a {
+  margin-right: 7px;
+  margin-bottom: 7px;
+  margin-left: 7px;
+  display: inline-block;
+}
+
+p a {
+  font-style: italic;
+}
+
+hr {
+  color: brown;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  color: Green;
+}
+
+a:visited {
+  color: rgb(110, 37, 37);
+}
+
+a:link {
+  color: brown;
+}
+
+a:active {
+  color: white;
+}
